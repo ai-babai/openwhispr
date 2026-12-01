@@ -1448,7 +1448,9 @@ class WindowManager {
       dockManager.setControlPanelVisible(false);
     });
 
-    MenuManager.setupControlPanelMenu(this.controlPanelWindow, () => this.openSettings());
+    MenuManager.setupControlPanelMenu(this.controlPanelWindow, (section) =>
+      this.openSettings(section)
+    );
 
     // The initial load may already own a queued note; only release a replaced document's session.
     // On commit, not on start: a navigation will-navigate blocks leaves the document in place.
@@ -2476,7 +2478,9 @@ class WindowManager {
     MenuManager.setupMainMenu(() => this.openSettings());
 
     if (this.controlPanelWindow && !this.controlPanelWindow.isDestroyed()) {
-      MenuManager.setupControlPanelMenu(this.controlPanelWindow, () => this.openSettings());
+      MenuManager.setupControlPanelMenu(this.controlPanelWindow, (section) =>
+        this.openSettings(section)
+      );
       this.controlPanelWindow.setTitle(i18nMain.t("window.controlPanelTitle"));
     }
 

@@ -1307,6 +1307,10 @@ export default function ControlPanel({ initialSettingsSection }: ControlPanelPro
               setSettingsSection(undefined);
               setShowSettings(true);
             }}
+            onOpenHelp={() => {
+              setSettingsSection("help");
+              setShowSettings(true);
+            }}
             onOpenReferrals={() => setShowReferrals(true)}
             onUpgrade={() => {
               setSettingsSection("plansBilling");
