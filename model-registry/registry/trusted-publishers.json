@@ -2,6 +2,7 @@
   "huggingFace": [
     "LiquidAI",
     "Qwen",
+    "ai-babai",
     "bartowski",
     "ggerganov",
     "ggml-org",
